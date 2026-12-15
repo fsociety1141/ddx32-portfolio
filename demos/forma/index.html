@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FORMA — студия детейлинга · Концепт</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../fonts.css">
+  <link rel="stylesheet" href="forma.css">
+  <script defer src="draft.js"></script>
+</head>
+<body>
+  <header>
+    <h1>
+      <svg viewBox="0 0 42 28" width="42" height="28" fill="currentColor" aria-hidden="true">
+        <path d="M12 1h30l-4 7H8zm-5 10h25l-4 7H3zM2 21h14l-4 7H0Z"/>
+      </svg>
+      FORMA
+    </h1>
+    <a href="../../#work">К портфолио DDx32 <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <div class="visual">
+      <img src="coupe.webp" alt="Синее купе в свете ламп студии" width="1536" height="1024">
+      <p>Детейлинг<br>кузова <i>и салона</i></p>
+    </div>
+    <section aria-label="Запись на детейлинг">
+      <form id="options" autocomplete="off">
+        <p class="step">01 / 02</p>
+        <h2>Выберите услугу</h2>
+        <fieldset aria-label="Услуги">
+          <label>
+            <input type="radio" name="service" value="Полировка кузова" checked>
+            <span>Полировка кузова<small>Мойка, очистка и полировка лака</small></span>
+          </label>
+          <label>
+            <input type="radio" name="service" value="Керамическое покрытие">
+            <span>Керамическое покрытие<small>Подготовка кузова и нанесение защитного слоя</small></span>
+          </label>
+          <label>
+            <input type="radio" name="service" value="Химчистка салона">
+            <span>Химчистка салона<small>Чистка сидений, ковров и дверных карт</small></span>
+          </label>
+        </fieldset>
+        <div class="fields">
+          <label>Автомобиль
+            <input type="text" name="car" maxlength="70" placeholder="Например, Audi A5">
+          </label>
+          <label>Желаемая дата
+            <input id="date" type="date" name="day">
+          </label>
+        </div>
+        <button type="submit">Подготовить черновик <span aria-hidden="true">→</span></button>
+      </form>
+      <div id="result" hidden>
+        <p class="step">02 / 02</p>
+        <h2>Черновик записи</h2>
+        <label>Текст можно изменить
+          <textarea id="draft" rows="7"></textarea>
+        </label>
+        <button type="button" id="back"><span aria-hidden="true">←</span> Изменить параметры</button>
+      </div>
+      <p class="note">Концепт студии. Данные остаются на устройстве, запись не отправляется.</p>
+    </section>
+  </main>
+</body>
+</html>
