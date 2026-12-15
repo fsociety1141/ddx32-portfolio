@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ru" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202020">
+  <meta name="description" content="Личный сайт DDx32. Веб-разработка для бизнеса в Красноярске, автоматизация и проекты.">
+  <title>DDx32 — сайты и автоматизация</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/lenis.min.js" defer></script>
+  <script src="smooth-scroll.js" defer></script>
+  <script src="scroll-scenes.js" defer></script>
+  <script src="request.js" defer></script>
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="DDx32, на главную">DDx32</a>
+      <nav aria-label="Основная навигация">
+        <a href="#about">Обо мне</a>
+        <a href="#activity">Услуги</a>
+        <a href="#pricing">Цены</a>
+        <a href="#work">Проекты</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a class="header-telegram" href="https://t.me/fsociety1142_bot?start=site">Telegram</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="page-title">
+      <canvas class="scene-canvas" data-scene="hero" aria-hidden="true"></canvas>
+      <h1 class="wordmark" id="page-title" aria-label="DDx32"><span>D</span><span>D</span><span>x</span><span>3</span><span>2</span></h1>
+      <div class="hero-bottom">
+        <p class="hero-intro">Делаю сайты для бизнеса<br class="wide-break"> и автоматизирую рабочие задачи.</p>
+        <a class="action" href="#work">Смотреть проекты</a>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="shell about-inner">
+        <h2 id="about-title">Обо мне</h2>
+        <div class="about-copy">
+          <p class="statement">Я DDx32, веб-разработчик из Красноярска.</p>
+          <p>Работаю над сайтами для местного бизнеса. Продумываю, как человек найдёт нужную услугу, разберётся в условиях и запишется или оставит заявку. Параллельно разрабатываю инструменты, которые упрощают работу с клиентами.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="activity shell" id="activity" aria-labelledby="activity-title">
+      <h2 id="activity-title">Чем занимаюсь</h2>
+      <dl class="activity-list">
+        <div>
+          <dt>Веб-разработка</dt>
+          <dd>Собираю сайты, где посетитель может посмотреть услуги и цены, узнать условия и связаться с бизнесом.</dd>
+        </div>
+        <div>
+          <dt>Автоматизация</dt>
+          <dd>Разрабатываю инструменты для поиска потенциальных клиентов и ведения контактов в одном месте.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="shell pricing-inner">
+        <div class="section-intro">
+          <h2 id="pricing-title">Цены</h2>
+          <p>Точную стоимость уточню после обсуждения задачи.</p>
+        </div>
+        <div class="pricing-art" aria-hidden="true"><canvas class="scene-canvas" data-scene="pricing"></canvas></div>
+        <ul class="pricing-list" aria-label="Услуги и начальные цены">
+          <li>
+            <div class="pricing-service">
+              <h3>Лендинг</h3>
+              <p>Одна страница для услуги, продукта или события.</p>
+            </div>
+            <p class="pricing-amount">от 20&nbsp;000&nbsp;₽</p>
+            <a class="pricing-link" href="#contact" data-request-service="Лендинг" aria-label="Выбрать лендинг">Выбрать</a>
+          </li>
+          <li>
+            <div class="pricing-service">
+              <h3>Сайт-визитка</h3>
+              <p>Несколько страниц о компании, услугах и способах связи.</p>
+            </div>
+            <p class="pricing-amount">от 25&nbsp;000&nbsp;₽</p>
+            <a class="pricing-link" href="#contact" data-request-service="Сайт-визитка" aria-label="Выбрать сайт-визитку">Выбрать</a>
+          </li>
+          <li>
+            <div class="pricing-service">
+              <h3>Продвижение в Яндексе</h3>
+              <p>Работа над тем, чтобы сайт находили по нужным запросам.</p>
+            </div>
+            <p class="pricing-amount">от 6&nbsp;000&nbsp;₽/мес</p>
+            <a class="pricing-link" href="#contact" data-request-service="Продвижение в Яндексе" aria-label="Выбрать продвижение в Яндексе">Выбрать</a>
+          </li>
+          <li>
+            <div class="pricing-service">
+              <h3>Поддержка</h3>
+              <p>Правки, обновления и проверка работы сайта.</p>
+            </div>
+            <p class="pricing-amount">от 3&nbsp;000&nbsp;₽/мес</p>
+            <a class="pricing-link" href="#contact" data-request-service="Поддержка" aria-label="Выбрать поддержку">Выбрать</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="shell work-inner">
+        <h2 id="work-title">Проекты</h2>
+        <div class="work-controls">
+          <button type="button" class="work-prev" aria-label="Предыдущий проект" aria-controls="work-rail" aria-disabled="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg>
+          </button>
+          <button type="button" class="work-next" aria-label="Следующий проект" aria-controls="work-rail">
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg>
+          </button>
+        </div>
+        <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+          <symbol id="expand-icon" viewBox="0 0 24 24">
+            <path d="M4 13v7h7m2-16h7v7M4 20l6-6m4-4 6-6"/>
+          </symbol>
+        </svg>
+        <ul class="work-rail" id="work-rail" data-lenis-prevent-horizontal aria-label="Галерея проектов">
+          <li>
+            <button type="button" class="work-card" aria-haspopup="dialog">
+              <img src="assets/portfolio/s-parfum.webp" width="1440" height="900" loading="lazy" alt="Флакон на главном экране магазина парфюмерии">
+              <span class="work-caption"><strong>S Parfum&amp;Cosmetics</strong>Лендинг</span>
+              <svg aria-hidden="true"><use href="#expand-icon"/></svg>
+            </button>
+            <template>
+              <p>Лендинг для магазина парфюмерии в Красноярске. Сделал анимацию флакона при прокрутке и добавил быстрый переход к звонку и маршруту до магазина</p>
+              <div class="work-actions">
+                <button type="button" class="action" data-similar>Хочу похожий сайт</button>
+                <a href="https://s-parfum-krasnoyarsk.meshedcow2.chatgpt.site/" target="_blank" rel="noopener noreferrer">Посмотреть сайт <span aria-hidden="true">↗</span></a>
+              </div>
+            </template>
+          </li>
+          <li>
+            <button type="button" class="work-card" aria-haspopup="dialog">
+              <img src="assets/culture-home.webp" width="1200" height="750" loading="lazy" alt="Главная страница кофейни с фотографией завтрака и кнопкой перехода в меню">
+              <span class="work-caption"><strong>Кофейня «Культура»</strong>Демо</span>
+              <svg aria-hidden="true"><use href="#expand-icon"/></svg>
+            </button>
+            <template>
+              <p>Демо сайта кофейни в Красноярске. Гости могут найти блюдо в электронном меню, добавить его в корзину и оформить заказ. Сотрудники видят заказы в своей панели.</p>
+              <details>
+                <summary>Посмотреть скриншот меню</summary>
+                <img src="assets/culture-menu.webp" width="1440" height="1100" loading="lazy" alt="Электронное меню «Культуры» с поиском, фильтрами и фотографиями блюд">
+              </details>
+            </template>
+          </li>
+          <li>
+            <button type="button" class="work-card" aria-haspopup="dialog">
+              <img src="assets/raydvorik-home.webp" width="1200" height="750" loading="lazy" alt="Сайт комплекса отдыха с каталогом бань и кнопкой выбора времени">
+              <span class="work-caption"><strong>Райский дворик</strong>Демо</span>
+              <svg aria-hidden="true"><use href="#expand-icon"/></svg>
+            </button>
+            <template>
+              <p>Демо сайта комплекса отдыха. В нём можно посмотреть бани, сауны и гостиничные номера, а также пройти сценарий бронирования с выбором даты и времени.</p>
+            </template>
+          </li>
+          <li>
+            <button type="button" class="work-card" aria-haspopup="dialog">
+              <img src="assets/portfolio/sechenie.webp" width="1440" height="900" loading="lazy" alt="Павильон в берёзовой роще в галерее архитектурной студии">
+              <span class="work-caption"><strong>Студия «Сечение»</strong>Концепт</span>
+              <svg aria-hidden="true"><use href="#expand-icon"/></svg>
+            </button>
+            <template>
+              <p>Концепт сайта архитектурной студии. В галерее можно посмотреть павильон в роще и интерьер читального зала.</p>
+              <div class="work-actions">
+                <a class="action" href="demos/sechenie/" target="_blank" rel="noopener noreferrer">Открыть демо <span aria-hidden="true">↗</span></a>
+              </div>
+            </template>
+          </li>
+          <li>
+            <button type="button" class="work-card" aria-haspopup="dialog">
+              <img src="assets/portfolio/forma.webp" width="1440" height="900" loading="lazy" alt="Синее купе и выбор услуг студии детейлинга">
+              <span class="work-caption"><strong>Детейлинг FORMA</strong>Концепт</span>
+              <svg aria-hidden="true"><use href="#expand-icon"/></svg>
+            </button>
+            <template>
+              <p>Концепт сайта студии детейлинга. Выберите услугу, укажите автомобиль и желаемую дату, чтобы подготовить черновик записи без отправки.</p>
+              <div class="work-actions">
+                <a class="action" href="demos/forma/" target="_blank" rel="noopener noreferrer">Открыть демо <span aria-hidden="true">↗</span></a>
+              </div>
+            </template>
+          </li>
+        </ul>
+      </div>
+      <dialog class="work-dialog" aria-labelledby="work-preview-title" data-lenis-prevent>
+        <header>
+          <h3 id="work-preview-title"></h3>
+          <button type="button" class="work-close" aria-label="Закрыть предпросмотр">
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
+          </button>
+        </header>
+        <div class="work-picture">
+          <button type="button" aria-label="Увеличить скриншот" aria-pressed="false"><img alt=""></button>
+        </div>
+        <div class="work-details"></div>
+      </dialog>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-inner">
+        <div class="contact-copy">
+          <h2 id="contact-title">Обсудим ваш сайт?</h2>
+          <p>Расскажите о задаче, и я предложу подходящий формат сайта.</p>
+          <a class="action contact-telegram" href="https://t.me/fsociety1142_bot?start=site">Написать в Telegram</a>
+          <div class="contact-email">
+            <a id="contact-email" href="mailto:savinb76@gmail.com">savinb76@gmail.com</a>
+            <button type="button" class="text-action" id="copy-address" hidden>Скопировать адрес</button>
+            <p class="copy-message" id="address-status" role="status"></p>
+            <div class="contact-signature" aria-hidden="true">
+              <span id="contact-signature">DDx32</span>
+              <canvas class="scene-canvas" data-scene="contact"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <form class="request-form" id="request" aria-labelledby="request-title" hidden>
+          <h3 id="request-title">Заявка на сайт</h3>
+          <fieldset class="request-services">
+            <legend>Что нужно</legend>
+            <div class="request-options">
+              <label><input type="checkbox" name="service" value="Лендинг"><span>Лендинг</span></label>
+              <label><input type="checkbox" name="service" value="Сайт-визитка"><span>Сайт-визитка</span></label>
+              <label><input type="checkbox" name="service" value="Продвижение в Яндексе"><span>Продвижение в Яндексе</span></label>
+              <label><input type="checkbox" name="service" value="Поддержка"><span>Поддержка</span></label>
+            </div>
+          </fieldset>
+
+          <div class="request-fields">
+            <label for="request-name">Как к вам обращаться
+              <input id="request-name" name="name" autocomplete="name" maxlength="80" pattern=".*\S.*" required>
+            </label>
+            <label for="request-contact">Телефон или ник в Telegram
+              <input id="request-contact" name="contact" placeholder="+7… или @ник" maxlength="100" pattern=".*\S.*" required>
+            </label>
+          </div>
+
+          <label for="request-message">Пара слов о задаче <span class="optional">(необязательно)</span>
+            <textarea id="request-message" name="message" placeholder="Например, что должно быть на сайте" maxlength="600" rows="4"></textarea>
+          </label>
+
+          <p class="request-hint" id="request-hint">Письмо откроется как черновик. Отправьте его из почтового приложения или скопируйте заявку для Telegram.</p>
+          <div class="request-actions">
+            <button type="submit" class="action" aria-describedby="request-hint">Открыть письмо</button>
+            <button type="button" class="text-action" id="copy-request">Скопировать заявку</button>
+          </div>
+          <p class="request-status" id="request-status" role="status"></p>
+          <label id="request-text" for="request-draft" hidden>Текст заявки
+            <textarea id="request-draft" rows="6" readonly></textarea>
+          </label>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span class="brand">DDx32</span>
+      <a href="#top">Наверх <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
