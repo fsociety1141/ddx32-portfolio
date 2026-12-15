@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сечение — архитектурная студия · Концепт</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../fonts.css">
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="studio.js"></script>
+</head>
+<body>
+  <header>
+    <h1>
+      <svg viewBox="0 0 42 40" width="42" height="40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M1 38V12L27 2v26L1 38Zm7 0V12L34 2v26L8 38Zm7 0V12L41 2v26L15 38Z"/>
+      </svg>
+      Сечение
+    </h1>
+    <span>Архитектурная студия</span>
+    <a href="../../#work">К портфолио DDx32 <span aria-hidden="true">↗</span></a>
+  </header>
+  <main aria-label="Галерея проектов">
+    <div class="description" aria-live="polite" aria-atomic="true">
+      <article id="pavilion">
+        <p class="category">01 / Архитектура</p>
+        <h2>Павильон <br>в роще</h2>
+        <p>Плоская кровля укрывает от дождя. Сквозной проход оставляет открытым вид на луг с обеих сторон павильона.</p>
+      </article>
+      <article id="library" hidden>
+        <p class="category">02 / Интерьер</p>
+        <h2>Читальный <br>зал</h2>
+        <p>Глубокий подоконник стал местом для чтения. Дубовые полки идут вдоль стены и обрамляют окно в сад.</p>
+      </article>
+    </div>
+    <div class="photographs">
+      <img src="grove.webp" width="1536" height="1024" alt="Открытый павильон из тёмного дерева на опушке берёзовой рощи">
+      <img src="reading.webp" width="1536" height="1024" alt="Комната с книжными полками и мягкой скамьёй у окна" hidden>
+    </div>
+    <div class="index" role="group" aria-label="Выбрать проект">
+      <button type="button" aria-pressed="true" aria-controls="pavilion">
+        <img src="grove.webp" alt="">Павильон в роще<span aria-hidden="true">↗</span>
+      </button>
+      <button type="button" aria-pressed="false" aria-controls="library">
+        <img src="reading.webp" alt="">Читальный зал<span aria-hidden="true">↗</span>
+      </button>
+    </div>
+  </main>
+  <footer><span>Концепт студии</span><span>Архитектурные визуализации</span></footer>
+</body>
+</html>
